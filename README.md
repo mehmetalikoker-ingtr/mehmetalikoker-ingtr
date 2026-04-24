@@ -1,0 +1,15 @@
+<h1>Hi there, I'm Mehmet! 👋</h1>
+
+💻 System Architect | 🤖 AI Enthusiast
+
+🧩 I’m currently working on **Generative AI, RAG-based systems and CRM solutions & integrations**.
+
+🛠 Tech Stack: **.NET, Java, Python, Angular, React, SQL**.
+
+🛡️ Cloud & Infrastructure: **AWS, OpenShift, Docker, Grafana, CI/CD, Load Balancing**.
+
+🏀 Huge **NBA** fan • ⌚ **Horology** enthusiast • 📖 **Literature** aficionado
+
+
+
+
